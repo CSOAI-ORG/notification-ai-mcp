@@ -3,7 +3,7 @@
 In-memory notification system with channels, priorities, and history. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, hashlib
 from datetime import datetime, timezone
